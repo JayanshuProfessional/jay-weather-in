@@ -29,7 +29,7 @@ A premium animated desktop weather application built using Python and CustomTkin
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/jay-weather-in.git
+git clone https://github.com/JayanshuProfessional/jay-weather-in.git
 ```
 
 **2. Open the project folder**
